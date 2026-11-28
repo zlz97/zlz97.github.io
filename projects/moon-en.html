@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="I implemented the BHOA-TDD optimization algorithm and ran 1,000 Monte Carlo simulations. The hybrid scenario had a modeled cost 37.1% below the rocket-only scenario.">
+  <meta name="theme-color" content="#f7f7f7">
+  <title>Lunar logistics optimization · Lingzhi Zhang</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="alternate" hreflang="zh-CN" href="./moon.html">
+  <script defer src="../gallery.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="../en.html">Lingzhi Zhang</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../en.html#about">About</a>
+        <a href="../en.html#education">Education</a>
+        <a href="../en.html#projects">Projects</a>
+        <a class="lang-link" lang="zh-CN" href="./moon.html">中文</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container detail-page" id="main">
+    <a class="back-link" href="../en.html#projects">Back to projects</a>
+    <header class="detail-header">
+      <p class="project-meta"><span>2026.01–2026.02</span><span>Programmer</span></p>
+      <h1>Lunar logistics optimization</h1>
+      <p class="detail-subtitle">2026 MCM/ICM Problem B · Hybrid logistics and stochastic optimization</p>
+      <ul class="tags" aria-label="Project topics"><li>MCM/ICM M Award</li><li>Mixed integer programming</li><li>Monte Carlo simulation</li></ul>
+    </header>
+    <figure class="media-figure detail-cover">
+      <a class="gallery-link" href="../assets/moon-architecture.png" aria-label="Enlarge image: Architecture of the Earth-Moon Space Elevator Logistics Network">
+        <img src="../assets/moon-architecture.png" width="1452" height="724" alt="Architecture of the Earth-Moon Space Elevator Logistics Network" decoding="async">
+      </a>
+      <figcaption>Architecture of the Earth-Moon Space Elevator Logistics Network</figcaption>
+    </figure>
+    <div class="project-notes">
+      <section><h2>The problem</h2><p>The team compared rocket-only, space-elevator-only, and hybrid scenarios across cost, completion time, and operational risk. The model also considered monthly water resupply after the base was established.</p></section>
+      <section><h2>My contribution</h2><p>I implemented BHOA-TDD. The outer layer searches feasible durations, and the inner layer minimizes cost for each duration using mixed-integer programming. Together they trace a cost–duration Pareto frontier. I ran 1,000 Monte Carlo simulations for disruptions such as launch failures and visualized the results of sensitivity analysis.</p></section>
+      <section><h2>Results</h2><p>Under the report’s assumptions, the hybrid scenario cost 37.1% less than the rocket-only scenario. For water resupply, the elevator covers baseline demand and rockets fill seasonal shortfalls. The team earned an M Award in the 2026 MCM/ICM.</p></section>
+    </div>
+    <section class="detail-gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading"><h2 id="gallery-title">Project gallery</h2><p>Select an image to enlarge it.</p></div>
+      <div class="gallery-grid">
+        <figure class="media-figure">
+      <a class="gallery-link" href="../assets/moon-simulation.webp" aria-label="Enlarge image: Monte Carlo distributions for the three transport scenarios">
+        <img src="../assets/moon-simulation.webp" width="1294" height="322" alt="Monte Carlo distributions for the three transport scenarios" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Monte Carlo distributions for the three transport scenarios</figcaption>
+    </figure>
+        <figure class="media-figure">
+      <a class="gallery-link" href="../assets/moon-water.webp" aria-label="Enlarge image: Monthly water supply: elevator capacity covers base demand and rockets cover peak demand">
+        <img src="../assets/moon-water.webp" width="1378" height="769" alt="Monthly water supply: elevator capacity covers base demand and rockets cover peak demand" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Monthly water supply: elevator capacity covers base demand and rockets cover peak demand</figcaption>
+    </figure>
+        <figure class="media-figure">
+      <a class="gallery-link" href="../assets/moon-pareto.webp" aria-label="Enlarge image: Pareto frontier comparing cost and duration for three lunar transportation scenarios">
+        <img src="../assets/moon-pareto.webp" width="1380" height="807" alt="Pareto frontier comparing cost and duration for three lunar transportation scenarios" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Pareto frontier comparing cost and duration for three lunar transportation scenarios</figcaption>
+    </figure>
+        <figure class="media-figure">
+      <a class="gallery-link" href="../assets/moon-sensitivity.webp" aria-label="Enlarge image: Sensitivity of cost and duration to launch and system failure rates">
+        <img src="../assets/moon-sensitivity.webp" width="1379" height="585" alt="Sensitivity of cost and duration to launch and system failure rates" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Sensitivity of cost and duration to launch and system failure rates</figcaption>
+    </figure>
+      </div>
+      <p class="media-source">Figures from the team&#39;s 2026 MCM/ICM Problem B report.</p>
+    </section>
+    <nav class="detail-nav" aria-label="More projects">
+      <a href="../en.html#projects">All projects</a>
+      <a href="./github-coding-en.html">Next: Github-Coding Repository Learning Assistant</a>
+    </nav>
+  </main>
+  <dialog class="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-inner">
+      <form method="dialog"><button class="lightbox-close" type="submit">Close</button></form>
+      <img class="lightbox-image" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </dialog>
+  <footer class="site-footer"><div class="container footer-inner"><span>Lingzhi Zhang</span><a href="mailto:2309060322@s.upc.edu.cn">2309060322@s.upc.edu.cn</a></div></footer>
+</body>
+</html>

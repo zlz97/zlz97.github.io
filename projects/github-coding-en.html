@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Turns an open-source Python repository into a guided learning path. The Explorer’s Journey sidebar takes users from the dependency graph and core code to a contribution task and their first pull request.">
+  <meta name="theme-color" content="#f7f7f7">
+  <title>Github-Coding Repository Learning Assistant · Lingzhi Zhang</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="alternate" hreflang="zh-CN" href="./github-coding.html">
+  <script defer src="../gallery.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="../en.html">Lingzhi Zhang</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../en.html#about">About</a>
+        <a href="../en.html#education">Education</a>
+        <a href="../en.html#projects">Projects</a>
+        <a class="lang-link" lang="zh-CN" href="./github-coding.html">中文</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container detail-page" id="main">
+    <a class="back-link" href="../en.html#projects">Back to projects</a>
+    <header class="detail-header">
+      <p class="project-meta"><span>Built entirely by an agent</span></p>
+      <h1>Github-Coding Repository Learning Assistant</h1>
+      <p class="detail-subtitle">Explore an open-source Python repository and make a first contribution through a gamified learning path</p>
+      <ul class="tags" aria-label="Project topics"><li>Python</li><li>Streamlit</li><li>AST</li><li>TF-IDF</li></ul>
+    </header>
+    <figure class="media-figure detail-cover">
+      <a class="gallery-link" href="../assets/github-coding-graph.webp" aria-label="Enlarge image: The Requests dependency graph, suggested entry points, and the Explorer’s Journey sidebar">
+        <img src="../assets/github-coding-graph.webp" width="2016" height="1138" alt="The Requests dependency graph, suggested entry points, and the Explorer’s Journey sidebar" decoding="async">
+      </a>
+      <figcaption>The Requests dependency graph, suggested entry points, and the Explorer’s Journey sidebar</figcaption>
+    </figure>
+    <div class="project-notes">
+      <section><h2>Gamified learning path</h2><p>The Explorer’s Journey sidebar is the main navigation. Five stages guide learners through the project overview, engineering setup, entry points and core files, a first contribution task, and the steps for opening a pull request.</p></section>
+      <section><h2>Repository analysis and source Q&amp;A</h2><p>Python AST parsing maps module imports into a dependency graph and ranks entry points by reference count. TF-IDF retrieves relevant source snippets for repository Q&amp;A. The task view brings together GitHub Issues, TODO/FIXME markers, and gaps in tests and documentation.</p></section>
+      <section><h2>How it was built</h2><p>Built entirely with a Claude Code agent, from the Streamlit interface and gamified navigation to static analysis, retrieval, and Q&amp;A.</p></section>
+    </div>
+    <section class="detail-gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading"><h2 id="gallery-title">Project gallery</h2><p>Click an image to enlarge it.</p></div>
+      <div class="gallery-grid">
+        <figure class="media-figure">
+          <a class="gallery-link" href="../assets/github-coding-journey.webp" aria-label="Enlarge image: Close-up of the first three Explorer’s Journey stages: project overview, engineering setup, and core code">
+            <img src="../assets/github-coding-journey.webp" width="510" height="972" alt="Close-up of the first three Explorer’s Journey stages: project overview, engineering setup, and core code" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Close-up of the first three Explorer’s Journey stages: project overview, engineering setup, and core code</figcaption>
+        </figure>
+        <figure class="media-figure">
+          <a class="gallery-link" href="../assets/github-coding-walkthrough.webp" aria-label="Enlarge image: Source walkthrough with task and contribution guidance in the sidebar">
+            <img src="../assets/github-coding-walkthrough.webp" width="2016" height="1127" alt="Source walkthrough with task and contribution guidance in the sidebar" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Source walkthrough with task and contribution guidance in the sidebar</figcaption>
+        </figure>
+        <figure class="media-figure">
+          <a class="gallery-link" href="../assets/github-coding-tasks.webp" aria-label="Enlarge image: Contribution task search and the task-board navigation">
+            <img src="../assets/github-coding-tasks.webp" width="2016" height="1117" alt="Contribution task search and the task-board navigation" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Contribution task search and the task-board navigation</figcaption>
+        </figure>
+        <figure class="media-figure">
+          <a class="gallery-link" href="../assets/github-coding-qa.webp" aria-label="Enlarge image: Repository Q&amp;A alongside open-source contribution guidance">
+            <img src="../assets/github-coding-qa.webp" width="2016" height="1137" alt="Repository Q&amp;A alongside open-source contribution guidance" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Repository Q&amp;A alongside open-source contribution guidance</figcaption>
+        </figure>
+      </div>
+      <p class="media-source">Screenshots from the running Github-Coding app.</p>
+    </section>
+
+    <nav class="detail-nav" aria-label="More projects">
+      <a href="../en.html#projects">All projects</a>
+      <a href="./spectrum-en.html">Next: Lingjian Zhìdùn</a>
+    </nav>
+  </main>
+  <dialog class="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-inner">
+      <form method="dialog"><button class="lightbox-close" type="submit">Close</button></form>
+      <img class="lightbox-image" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </dialog>
+  <footer class="site-footer"><div class="container footer-inner"><span>Lingzhi Zhang</span><a href="mailto:2309060322@s.upc.edu.cn">2309060322@s.upc.edu.cn</a></div></footer>
+</body>
+</html>

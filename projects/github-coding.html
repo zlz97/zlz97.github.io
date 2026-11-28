@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="把开源 Python 仓库变成一条可探索的学习路线。用户沿着右侧「探索者之旅」逐步看懂依赖图和核心代码、定位贡献任务，直到准备提交第一个 PR。">
+  <meta name="theme-color" content="#f7f7f7">
+  <title>Github-Coding 仓库学习助手 · 张凌志</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="alternate" hreflang="en" href="./github-coding-en.html">
+  <script defer src="../gallery.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="../index.html">张凌志</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="../index.html#about">简介</a>
+        <a href="../index.html#education">教育经历</a>
+        <a href="../index.html#projects">项目</a>
+        <a class="lang-link" lang="en" href="./github-coding-en.html">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container detail-page" id="main">
+    <a class="back-link" href="../index.html#projects">返回项目</a>
+    <header class="detail-header">
+      <p class="project-meta"><span>全程由 Agent 制作</span></p>
+      <h1>Github-Coding 仓库学习助手</h1>
+      <p class="detail-subtitle">用依赖图和游戏化学习路线，引导用户从读懂仓库到发起第一次开源贡献</p>
+      <ul class="tags" aria-label="项目关键词"><li>Python</li><li>Streamlit</li><li>AST</li><li>TF-IDF</li></ul>
+    </header>
+    <figure class="media-figure detail-cover">
+      <a class="gallery-link" href="../assets/github-coding-graph.webp" aria-label="放大图片：Requests 仓库的依赖图、核心入口推荐与右侧「探索者之旅」">
+        <img src="../assets/github-coding-graph.webp" width="2016" height="1138" alt="Requests 仓库的依赖图、核心入口推荐与右侧「探索者之旅」" decoding="async">
+      </a>
+      <figcaption>Requests 仓库的依赖图、核心入口推荐与右侧「探索者之旅」</figcaption>
+    </figure>
+    <div class="project-notes">
+      <section><h2>游戏化学习路线</h2><p>右侧「探索者之旅」是整个产品的主导航。新手村带用户看懂项目全貌，备战区识别工程配置，核心城引导阅读入口和关键模块，任务板推荐可上手的 Issue，最后由传送门给出提交 PR 的指引。</p></section>
+      <section><h2>仓库分析与源码问答</h2><p>Python AST 解析模块导入关系，生成依赖图并按引用次数推荐核心文件。源码问答以 TF-IDF 检索相关片段，贡献任务页汇集 GitHub Issues、TODO/FIXME，以及测试和文档缺口。</p></section>
+      <section><h2>开发方式</h2><p>全程使用 Claude Code Agent 制作，覆盖 Streamlit 界面、静态分析、检索与问答、游戏化路线导航。</p></section>
+    </div>
+    <section class="detail-gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading"><h2 id="gallery-title">项目图集</h2><p>点击图片可放大查看。</p></div>
+      <div class="gallery-grid">
+        <figure class="media-figure">
+          <a class="gallery-link" href="../assets/github-coding-journey.webp" aria-label="放大图片：「探索者之旅」导航近景，展示仓库总览、工程准备和核心代码三个阶段">
+            <img src="../assets/github-coding-journey.webp" width="510" height="972" alt="「探索者之旅」导航近景，展示仓库总览、工程准备和核心代码三个阶段" loading="lazy" decoding="async">
+          </a>
+          <figcaption>「探索者之旅」导航近景，展示仓库总览、工程准备和核心代码三个阶段</figcaption>
+        </figure>
+        <figure class="media-figure">
+          <a class="gallery-link" href="../assets/github-coding-walkthrough.webp" aria-label="放大图片：核心文件的代码解读与右侧的任务、提交指引">
+            <img src="../assets/github-coding-walkthrough.webp" width="2016" height="1127" alt="核心文件的代码解读与右侧的任务、提交指引" loading="lazy" decoding="async">
+          </a>
+          <figcaption>核心文件的代码解读与右侧的任务、提交指引</figcaption>
+        </figure>
+        <figure class="media-figure">
+          <a class="gallery-link" href="../assets/github-coding-tasks.webp" aria-label="放大图片：贡献任务检索与右侧的任务板导航">
+            <img src="../assets/github-coding-tasks.webp" width="2016" height="1117" alt="贡献任务检索与右侧的任务板导航" loading="lazy" decoding="async">
+          </a>
+          <figcaption>贡献任务检索与右侧的任务板导航</figcaption>
+        </figure>
+        <figure class="media-figure">
+          <a class="gallery-link" href="../assets/github-coding-qa.webp" aria-label="放大图片：仓库问答示例与右侧的开源贡献指引">
+            <img src="../assets/github-coding-qa.webp" width="2016" height="1137" alt="仓库问答示例与右侧的开源贡献指引" loading="lazy" decoding="async">
+          </a>
+          <figcaption>仓库问答示例与右侧的开源贡献指引</figcaption>
+        </figure>
+      </div>
+      <p class="media-source">截图来自 Github-Coding 的实际运行界面。</p>
+    </section>
+
+    <nav class="detail-nav" aria-label="其他项目">
+      <a href="../index.html#projects">所有项目</a>
+      <a href="./spectrum.html">下一项：灵鉴智盾</a>
+    </nav>
+  </main>
+  <dialog class="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-inner">
+      <form method="dialog"><button class="lightbox-close" type="submit">关闭</button></form>
+      <img class="lightbox-image" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </dialog>
+  <footer class="site-footer"><div class="container footer-inner"><span>张凌志</span><a href="mailto:2309060322@s.upc.edu.cn">2309060322@s.upc.edu.cn</a></div></footer>
+</body>
+</html>

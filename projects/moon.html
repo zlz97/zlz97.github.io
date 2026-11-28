@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="实现 BHOA-TDD 双层混合优化算法，并开展 1,000 次蒙特卡洛仿真。混合运输方案的模拟总成本较纯火箭方案低 37.1%。">
+  <meta name="theme-color" content="#f7f7f7">
+  <title>月球物资运输规划 · 张凌志</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="alternate" hreflang="en" href="./moon-en.html">
+  <script defer src="../gallery.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="../index.html">张凌志</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="../index.html#about">简介</a>
+        <a href="../index.html#education">教育经历</a>
+        <a href="../index.html#projects">项目</a>
+        <a class="lang-link" lang="en" href="./moon-en.html">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container detail-page" id="main">
+    <a class="back-link" href="../index.html#projects">返回项目</a>
+    <header class="detail-header">
+      <p class="project-meta"><span>2026.01–2026.02</span><span>编程手</span></p>
+      <h1>月球物资运输规划</h1>
+      <p class="detail-subtitle">2026 MCM/ICM B 题 · 混合运力与随机优化</p>
+      <ul class="tags" aria-label="项目关键词"><li>MCM/ICM M 奖</li><li>混合整数规划</li><li>蒙特卡洛仿真</li></ul>
+    </header>
+    <figure class="media-figure detail-cover">
+      <a class="gallery-link" href="../assets/moon-architecture.png" aria-label="放大图片：地月太空电梯物流网络架构">
+        <img src="../assets/moon-architecture.png" width="1452" height="724" alt="地月太空电梯物流网络架构" decoding="async">
+      </a>
+      <figcaption>地月太空电梯物流网络架构</figcaption>
+    </figure>
+    <div class="project-notes">
+      <section><h2>建模问题</h2><p>团队比较纯火箭、纯太空电梯和混合运输三种方案，评估物资运输的成本、工期与运行风险。模型还把运输规划延伸到基地建成后的月度用水补给。</p></section>
+      <section><h2>我参与的工作</h2><p>实现基于时间域分解的双层混合优化算法 BHOA-TDD。外层搜索可行工期，内层在给定工期下用混合整数规划求最低成本，形成成本与工期的帕累托前沿。针对发射失败等随机工况执行 1,000 次蒙特卡洛仿真，并绘制敏感性分析图。</p></section>
+      <section><h2>报告结果</h2><p>在报告设定下，混合方案的模拟总成本较纯火箭方案低 37.1%。月度供水策略由电梯承担基础运量，在旺季用火箭补足缺口。团队获 2026 年 MCM/ICM M 奖。</p></section>
+    </div>
+    <section class="detail-gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading"><h2 id="gallery-title">项目图集</h2><p>点击图片可放大查看。</p></div>
+      <div class="gallery-grid">
+        <figure class="media-figure">
+      <a class="gallery-link" href="../assets/moon-simulation.webp" aria-label="放大图片：三种运输方案的蒙特卡洛仿真分布">
+        <img src="../assets/moon-simulation.webp" width="1294" height="322" alt="三种运输方案的蒙特卡洛仿真分布" loading="lazy" decoding="async">
+      </a>
+      <figcaption>三种运输方案的蒙特卡洛仿真分布</figcaption>
+    </figure>
+        <figure class="media-figure">
+      <a class="gallery-link" href="../assets/moon-water.webp" aria-label="放大图片：月度用水补给中，太空电梯承担基础运力，火箭补充高峰需求">
+        <img src="../assets/moon-water.webp" width="1378" height="769" alt="月度用水补给中，太空电梯承担基础运力，火箭补充高峰需求" loading="lazy" decoding="async">
+      </a>
+      <figcaption>月度用水补给中，太空电梯承担基础运力，火箭补充高峰需求</figcaption>
+    </figure>
+        <figure class="media-figure">
+      <a class="gallery-link" href="../assets/moon-pareto.webp" aria-label="放大图片：三种月球运输方案的成本与工期帕累托前沿">
+        <img src="../assets/moon-pareto.webp" width="1380" height="807" alt="三种月球运输方案的成本与工期帕累托前沿" loading="lazy" decoding="async">
+      </a>
+      <figcaption>三种月球运输方案的成本与工期帕累托前沿</figcaption>
+    </figure>
+        <figure class="media-figure">
+      <a class="gallery-link" href="../assets/moon-sensitivity.webp" aria-label="放大图片：发射与系统故障率变化对成本和工期的影响">
+        <img src="../assets/moon-sensitivity.webp" width="1379" height="585" alt="发射与系统故障率变化对成本和工期的影响" loading="lazy" decoding="async">
+      </a>
+      <figcaption>发射与系统故障率变化对成本和工期的影响</figcaption>
+    </figure>
+      </div>
+      <p class="media-source">图表来自团队 2026 MCM/ICM B 题报告。</p>
+    </section>
+    <nav class="detail-nav" aria-label="其他项目">
+      <a href="../index.html#projects">所有项目</a>
+      <a href="./github-coding.html">下一项：Github-Coding 仓库学习助手</a>
+    </nav>
+  </main>
+  <dialog class="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-inner">
+      <form method="dialog"><button class="lightbox-close" type="submit">关闭</button></form>
+      <img class="lightbox-image" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </dialog>
+  <footer class="site-footer"><div class="container footer-inner"><span>张凌志</span><a href="mailto:2309060322@s.upc.edu.cn">2309060322@s.upc.edu.cn</a></div></footer>
+</body>
+</html>

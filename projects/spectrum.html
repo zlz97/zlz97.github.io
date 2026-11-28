@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="参与 APK 静动态解析、部分前后端功能开发和技术文档编写。系统支持样本提交、分析进度查询及风险报告导出。">
+  <meta name="theme-color" content="#f7f7f7">
+  <title>灵鉴智盾 · 张凌志</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="alternate" hreflang="en" href="./spectrum-en.html">
+  <script defer src="../gallery.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="../index.html">张凌志</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="../index.html#about">简介</a>
+        <a href="../index.html#education">教育经历</a>
+        <a href="../index.html#projects">项目</a>
+        <a class="lang-link" lang="en" href="./spectrum-en.html">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container detail-page" id="main">
+    <a class="back-link" href="../index.html#projects">返回项目</a>
+    <header class="detail-header">
+      <p class="project-meta"><span>2025.01–2025.08</span><span>核心成员</span></p>
+      <h1>灵鉴智盾</h1>
+      <p class="detail-subtitle">涉诈 APP 智能识别分析系统</p>
+      <ul class="tags" aria-label="项目关键词"><li>Java</li><li>Spring Boot</li><li>Vue 3</li><li>MySQL</li><li>RAG</li></ul>
+    </header>
+    <figure class="media-figure detail-cover">
+      <a class="gallery-link" href="../assets/spectrum-home.webp" aria-label="放大图片：灵鉴智盾首页截图，显示系统标题和上传入口">
+        <img src="../assets/spectrum-home.webp" width="831" height="471" alt="灵鉴智盾首页截图，显示系统标题和上传入口" decoding="async">
+      </a>
+      <figcaption>灵鉴智盾首页截图，显示系统标题和上传入口</figcaption>
+    </figure>
+    <div class="project-notes">
+      <section><h2>我参与的工作</h2><p>参与 APK 静动态解析和部分前后端功能开发。静态模块以 Java 集成 Apktool，从清单和签名中读取包名、权限及证书信息。动态模块采集运行时的网络通联记录，补充静态解析看不到的行为。</p></section>
+      <section><h2>从样本提交到风险报告</h2><p>Web 端通过 REST API 串起文件或链接提交、进度查询、结果展示和报告导出。报告呈现文件构成、静态特征与运行时记录，案例知识库与 RAG 支持对涉诈应用细分为 13 类。</p></section>
+      <section><h2>验证结果</h2><p>团队记录的 12 项功能用例均达到预期，覆盖样本上传、进度、名单配置和分析结果核对。项目获得软件著作权。</p></section>
+    </div>
+    <section class="detail-gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading"><h2 id="gallery-title">项目图集</h2><p>点击图片可放大查看。</p></div>
+      <div class="gallery-grid">
+        <figure class="media-figure">
+          <a class="gallery-link" href="../assets/spectrum-architecture.jpg" aria-label="放大图片：系统分层架构图，展示界面层、业务层和持久化层">
+            <img src="../assets/spectrum-architecture.jpg" width="830" height="467" alt="系统分层架构图，展示界面层、业务层和持久化层" loading="lazy" decoding="async">
+          </a>
+          <figcaption>系统分层架构图，展示界面层、业务层和持久化层</figcaption>
+        </figure>
+        <figure class="media-figure">
+      <a class="gallery-link" href="../assets/spectrum-upload.webp" aria-label="放大图片：通过链接提交 APK 的界面">
+        <img src="../assets/spectrum-upload.webp" width="831" height="488" alt="通过链接提交 APK 的界面" loading="lazy" decoding="async">
+      </a>
+      <figcaption>通过链接提交 APK 的界面</figcaption>
+    </figure>
+        <figure class="media-figure">
+      <a class="gallery-link" href="../assets/spectrum-analysis.webp" aria-label="放大图片：分析报告中的文件统计与可视化">
+        <img src="../assets/spectrum-analysis.webp" width="691" height="489" alt="分析报告中的文件统计与可视化" loading="lazy" decoding="async">
+      </a>
+      <figcaption>分析报告中的文件统计与可视化</figcaption>
+    </figure>
+        <figure class="media-figure">
+      <a class="gallery-link" href="../assets/spectrum-dashboard.webp" aria-label="放大图片：系统数据可视化大屏节选">
+        <img src="../assets/spectrum-dashboard.webp" width="831" height="336" alt="系统数据可视化大屏节选" loading="lazy" decoding="async">
+      </a>
+      <figcaption>系统数据可视化大屏节选</figcaption>
+    </figure>
+      </div>
+      <p class="media-source">系统截图与架构图来自《灵鉴智盾设计文档》。</p>
+    </section>
+    <nav class="detail-nav" aria-label="其他项目">
+      <a href="../index.html#projects">所有项目</a>
+      <a href="./career.html">下一项：启明星图 · 职引未来</a>
+    </nav>
+  </main>
+  <dialog class="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-inner">
+      <form method="dialog"><button class="lightbox-close" type="submit">关闭</button></form>
+      <img class="lightbox-image" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </dialog>
+  <footer class="site-footer"><div class="container footer-inner"><span>张凌志</span><a href="mailto:2309060322@s.upc.edu.cn">2309060322@s.upc.edu.cn</a></div></footer>
+</body>
+</html>
